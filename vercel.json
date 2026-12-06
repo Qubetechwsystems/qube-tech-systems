@@ -51,6 +51,15 @@
       ]
     },
     {
+      "source": "/c80d0279307d4d7d88b69988c84ea2b1.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        }
+      ]
+    },
+    {
       "source": "/(.*)",
       "headers": [
         {
