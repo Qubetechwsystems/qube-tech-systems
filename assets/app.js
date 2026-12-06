@@ -32,7 +32,11 @@ function handleLeadSubmit(e) {
   closeLeadModal();
 }
 
-function switchHeroTab(tabId) {
+var heroTabsOrder = ['web', 'seo', 'ads'];
+var heroTabIndex = 0;
+var heroAutoTimer = null;
+
+function switchHeroTab(tabId, userClicked) {
   var btns = document.querySelectorAll('.tab-btn');
   var panels = document.querySelectorAll('.tab-panel');
   btns.forEach(function (b) {
@@ -41,6 +45,12 @@ function switchHeroTab(tabId) {
   panels.forEach(function (p) {
     p.classList.toggle('active', p.id === 'panel-' + tabId);
   });
+  var idx = heroTabsOrder.indexOf(tabId);
+  if (idx !== -1) heroTabIndex = idx;
+  if (userClicked && heroAutoTimer) {
+    clearInterval(heroAutoTimer);
+    heroAutoTimer = null;
+  }
 }
 
 function toggleMobileMenu() {
@@ -53,6 +63,13 @@ document.addEventListener('keydown', function (e) {
 });
 
 document.addEventListener('DOMContentLoaded', function () {
+  var heroTabs = document.querySelectorAll('.tab-btn');
+  if (heroTabs.length === 3) {
+    heroAutoTimer = setInterval(function () {
+      heroTabIndex = (heroTabIndex + 1) % heroTabsOrder.length;
+      switchHeroTab(heroTabsOrder[heroTabIndex], false);
+    }, 3600);
+  }
   if ('IntersectionObserver' in window) {
     var els = document.querySelectorAll('.reveal');
     els.forEach(function (el) { el.classList.add('is-hidden'); });
