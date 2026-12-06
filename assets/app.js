@@ -58,6 +58,24 @@ function toggleMobileMenu() {
   if (drawer) drawer.classList.toggle('open');
 }
 
+var selectedEstGoal = '2-Day Business Website (₹8,999)';
+function selectEstGoal(btn, goalLabel, estimateText) {
+  selectedEstGoal = goalLabel;
+  document.querySelectorAll('.est-pill').forEach(function (p) { p.classList.remove('active'); });
+  if (btn) btn.classList.add('active');
+  var out = document.getElementById('estPreview');
+  if (out && estimateText) out.innerText = estimateText;
+}
+
+function submitQuickEstimator(e) {
+  e.preventDefault();
+  var name = (document.getElementById('estName').value || '').trim();
+  var biz = (document.getElementById('estBusiness').value || '').trim();
+  var area = (document.getElementById('estArea').value || 'Jaipur').trim();
+  var msg = 'Hi Qube Tech Systems, I am ' + name + ' from ' + biz + ' (' + area + '). I selected: *' + selectedEstGoal + '*. Please send my free ranking audit & proposal.';
+  window.open('https://wa.me/918503906208?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+}
+
 document.addEventListener('keydown', function (e) {
   if (e.key === 'Escape') closeLeadModal();
 });
@@ -81,7 +99,7 @@ document.addEventListener('DOMContentLoaded', function () {
           io.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.08 });
+    }, { threshold: 0.04 });
     els.forEach(function (el) { io.observe(el); });
   }
 });
