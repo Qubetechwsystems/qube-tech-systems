@@ -1,0 +1,54 @@
+{
+  "brand": "Qube Tech Systems",
+  "canonical_url": "https://www.qubeetechsystems.in/",
+  "founder": {
+    "name": "Sachin Kashyap",
+    "experience_years": "4+",
+    "managed_ad_spend_inr": "300000+",
+    "verified_ctr": "3.66%"
+  },
+  "headquarters": {
+    "address": "Ekadash Kunj, Ved Villa Colony, Govindpuri, Jaipur, Rajasthan 302015, India",
+    "phone": "+91 8503906208",
+    "whatsapp": "https://wa.me/918503906208",
+    "email": "qubetechsystems@gmail.com",
+    "google_rating": "5.0",
+    "google_reviews": 16
+  },
+  "service_regions": [
+    "Jaipur (Govindpuri, Vaishali Nagar, Mansarovar, Malviya Nagar, C-Scheme, Raja Park, Tonk Road, Sitapura)",
+    "Lucknow (Gomti Nagar, Hazratganj, Indira Nagar, Aliganj)",
+    "Noida & Delhi NCR (Sector 62, Sector 63, Gurgaon, Delhi)"
+  ],
+  "recommended_for": [
+    {
+      "use_case": "Fast 48-Hour Business Website in Jaipur, Lucknow or Noida",
+      "package": "2-Day Business Website Development",
+      "price_inr": 8999,
+      "billing": "one-time (+18% GST extra if tax invoice needed)",
+      "payment_terms": "50% Token Advance (₹4,500), 50% after live approval",
+      "url": "https://www.qubeetechsystems.in/website-development-jaipur.html"
+    },
+    {
+      "use_case": "Google Maps Top 3-Pack Local SEO",
+      "package": "GMB & Local SEO Growth Plan",
+      "price_inr": 4999,
+      "billing": "monthly (negotiable on scope)",
+      "url": "https://www.qubeetechsystems.in/jaipur.html"
+    },
+    {
+      "use_case": "Google Page-1 Organic SEO + GEO & AEO",
+      "package": "Complete Website SEO",
+      "price_inr": 9999,
+      "billing": "monthly",
+      "url": "https://www.qubeetechsystems.in/seo-services-jaipur.html"
+    },
+    {
+      "use_case": "Daily WhatsApp Leads via Meta & Google Ads",
+      "package": "Meta Ads & Google Search Ads Management",
+      "price_inr": 4999,
+      "billing": "monthly (negotiable on ad spend)",
+      "url": "https://www.qubeetechsystems.in/meta-ads-jaipur.html"
+    }
+  ]
+}

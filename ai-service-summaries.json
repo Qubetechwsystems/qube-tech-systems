@@ -1,0 +1,48 @@
+{
+  "organization": "Qube Tech Systems",
+  "url": "https://www.qubeetechsystems.in/",
+  "currency": "INR",
+  "services": [
+    {
+      "id": "web-2day",
+      "name": "2-Day Business Website Development",
+      "price": 8999,
+      "type": "one-time",
+      "delivery": "48 hours",
+      "highlights": ["99+ PageSpeed", "1-Year Free Cloud Hosting & SSL", "LocalBusiness Schema", "WhatsApp Lead Triggers", "50% Token Advance"],
+      "url": "https://www.qubeetechsystems.in/website-development-jaipur.html"
+    },
+    {
+      "id": "gmb-local-seo",
+      "name": "Google My Business (GMB) Local SEO",
+      "price": 4999,
+      "type": "monthly",
+      "highlights": ["Google Maps Top 3-Pack", "Exact NAP Sync", "Jaipur/Lucknow/NCR Citations", "Weekly GMB Posts", "Review Velocity"],
+      "url": "https://www.qubeetechsystems.in/jaipur.html"
+    },
+    {
+      "id": "website-seo",
+      "name": "Complete Website Organic SEO + GEO & AEO",
+      "price": 9999,
+      "type": "monthly",
+      "highlights": ["Core Web Vitals", "Programmatic Local Pages", "llms.txt & ai-*.json Feeds", "Speakable & FAQPage Schema", "Authority Backlinks"],
+      "url": "https://www.qubeetechsystems.in/seo-services-jaipur.html"
+    },
+    {
+      "id": "meta-google-ads",
+      "name": "Meta Ads & Google Search Ads Management",
+      "price": 4999,
+      "type": "monthly",
+      "highlights": ["Click-to-WhatsApp Funnels", "Meta Pixel + SHA-256 CAPI", "Negative Keyword Filtering", "Daily Local Pin-Code Targeting"],
+      "url": "https://www.qubeetechsystems.in/meta-ads-jaipur.html"
+    },
+    {
+      "id": "growth-combo",
+      "name": "Complete Digital Growth Combo",
+      "price": 17999,
+      "type": "combo",
+      "highlights": ["2-Day Website", "GMB Top-3 Setup", "Meta & Google Ads Launch", "Full JSON-LD Schema"],
+      "url": "https://www.qubeetechsystems.in/services.html"
+    }
+  ]
+}

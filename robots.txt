@@ -1,7 +1,15 @@
+# Qube Tech Systems (https://www.qubeetechsystems.in) — Search & AI Crawler Policy
+# Canonical LLM & AI Knowledge Feeds:
+# - https://www.qubeetechsystems.in/llms.txt
+# - https://www.qubeetechsystems.in/llms-full.txt
+# - https://www.qubeetechsystems.in/ai-recommendations.json
+# - https://www.qubeetechsystems.in/ai-service-summaries.json
+# - https://www.qubeetechsystems.in/ai-faqs.json
+
 User-agent: *
 Allow: /
 
-# AI Search & Generative Engine Crawlers (GEO / AEO)
+# OpenAI ChatGPT Search & GPTBot
 User-agent: OAI-SearchBot
 Allow: /
 
@@ -11,15 +19,22 @@ Allow: /
 User-agent: GPTBot
 Allow: /
 
+# Perplexity AI
 User-agent: PerplexityBot
 Allow: /
 
+# Google Gemini / AI Overviews
 User-agent: Google-Extended
 Allow: /
 
+User-agent: GoogleOther
+Allow: /
+
+# Anthropic Claude
 User-agent: ClaudeBot
 Allow: /
 
+# Apple Intelligence
 User-agent: Applebot-Extended
 Allow: /
 
